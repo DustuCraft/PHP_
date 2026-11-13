@@ -1,0 +1,22 @@
+{
+    "name": "student/weekly-schedule",
+    "description": "Weekly university schedule - individual variant 2",
+    "type": "project",
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "University\\Schedule\\": "src/"
+        }
+    },
+    "scripts": {
+        "check": [
+            "@php -l public/index.php",
+            "@php tests/run.php"
+        ]
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
